@@ -1,4 +1,4 @@
-# Groq CLI - AI-Powered Coding Assistant
+# Mika Code - AI-Powered Coding Assistant
 
 A powerful command-line interface that replicates Claude CLI functionality using Groq API.
 
