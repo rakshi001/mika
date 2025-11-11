@@ -34,7 +34,7 @@ cp .env.example .env
 groq-cli
 
 # Or with a direct prompt
-groq-cli "Create a React calculator app"
+groq-cli "Create a NextJS calculator app"
 ```
 
 ## Commands
